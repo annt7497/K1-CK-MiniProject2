@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dự án AI Mini Project 2: Hướng dẫn học sinh tạo ra Người Bạn Mới Sáng Tạo sử dụng công cụ AI.">
+    <title>AI Mini Project 2: Người Bạn Mới Sáng Tạo</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cấu hình Font và Tailwind -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .section-header {
+            border-left: 6px solid #ef4444; /* Màu đỏ nổi bật */
+            padding-left: 1rem;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="bg-red-500 text-white p-6 shadow-lg">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-3xl font-extrabold tracking-tight">
+                DỰ ÁN AI - MINI PROJECT 2
+            </h1>
+            <p class="text-xl font-semibold mt-2 md:mt-0">
+                🚀 Người Bạn Mới Sáng Tạo
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Context & Overview Section -->
+        <section class="mb-12 bg-white p-6 rounded-xl card-shadow">
+            <h2 class="text-3xl font-bold mb-4 section-header text-red-600">
+                1. Bối Cảnh Dự Án (Project Context)
+            </h2>
+            <div class="space-y-4 text-gray-700">
+                <p>Trong cuộc sống hằng ngày, các em thường thấy nhiều đồ vật, thiết bị thông minh quanh mình như: loa thông minh, robot hút bụi, camera nhận diện khuôn mặt... Những đồ vật này đều có sự hỗ trợ của AI để giúp con người làm việc dễ dàng hơn.</p>
+                <p class="text-lg font-semibold border-l-4 border-yellow-500 pl-3 py-1 bg-yellow-50">
+                    Trong dự án này, các em sẽ tự tạo ra một "người bạn mới sáng tạo" bằng cách:
+                </p>
+                <ul class="list-disc list-inside ml-4 space-y-2">
+                    <li>Nhận diện đồ vật/thiết bị có AI.</li>
+                    <li>Nghĩ ra ý tưởng tạo hình cho người bạn mới.</li>
+                    <li>Viết câu lệnh (Prompt).</li>
+                    <li>Sử dụng công cụ AI tạo sinh để biến ý tưởng thành hình ảnh.</li>
+                </ul>
+                <p>Dự án hướng tới việc giúp học sinh <span class="font-bold">hiểu AI làm gì – con người làm gì</span>, và biết tạo ra sản phẩm một cách trung thực và rõ ràng.</p>
+            </div>
+        </section>
+
+        <!-- Objectives Section -->
+        <section class="mb-12 bg-white p-6 rounded-xl card-shadow">
+            <h2 class="text-3xl font-bold mb-4 section-header text-green-600">
+                2. Mục Tiêu Đánh Giá (Learning Objectives)
+            </h2>
+            <p class="text-lg text-gray-700 mb-4">Học sinh vận dụng kiến thức trong Unit “Em và trợ lý AI” để đạt được các mục tiêu sau:</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 bg-green-100 rounded-lg shadow-inner">
+                    <p class="font-semibold text-green-800">🎯 Nhận Diện</p>
+                    <p class="text-sm text-green-700">Nhận diện được thiết bị/ứng dụng có AI trong gia đình và lớp học.</p>
+                </div>
+                <div class="p-4 bg-green-100 rounded-lg shadow-inner">
+                    <p class="font-semibold text-green-800">💡 Lên Ý Tưởng</p>
+                    <p class="text-sm text-green-700">Lên ý tưởng cho “người bạn mới sáng tạo” của mình.</p>
+                </div>
+                <div class="p-4 bg-green-100 rounded-lg shadow-inner">
+                    <p class="font-semibold text-green-800">✍️ Viết Lệnh</p>
+                    <p class="text-sm text-green-700">Viết được câu lệnh (prompt) mô tả chi tiết để AI tạo hình.</p>
+                </div>
+                <div class="p-4 bg-green-100 rounded-lg shadow-inner">
+                    <p class="font-semibold text-green-800">🤖 Tạo Hình</p>
+                    <p class="text-sm text-green-700">Sử dụng AI tạo sinh để hiện thực hóa ý tưởng thành hình ảnh.</p>
+                </div>
+                <div class="p-4 bg-green-100 rounded-lg shadow-inner col-span-1 md:col-span-2">
+                    <p class="font-semibold text-green-800">⚖️ Phân Biệt Vai Trò</p>
+                    <p class="text-sm text-green-700">Phân biệt vai trò của chính mình và vai trò của AI trong sản phẩm.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section class="mb-12 bg-white p-6 rounded-xl card-shadow">
+            <h2 class="text-3xl font-bold mb-4 section-header text-blue-600">
+                3. Công Cụ Sử Dụng (Tools)
+            </h2>
+            <div class="flex items-center space-x-4 p-4 bg-blue-100 rounded-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                </svg>
+                <p class="text-lg text-blue-800 font-semibold">
+                    Phần mềm/Công cụ AI Tạo Sinh: <span class="font-bold text-xl">Gemini</span> hoặc công cụ do Giáo viên hướng dẫn.
+                </p>
+            </div>
+        </section>
+
+        <!-- Timeline & Tasks Section -->
+        <section class="mb-12 bg-white p-6 rounded-xl card-shadow">
+            <h2 class="text-3xl font-bold mb-4 section-header text-purple-600">
+                4. Thời Gian & Nhiệm Vụ Thực Hiện (Timeline & Steps)
+            </h2>
+            <div class="space-y-6">
+                
+                <!-- Tiết 1 -->
+                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                    <h3 class="text-2xl font-semibold text-purple-700 mb-2">Tiết 1: Nhận Diện & Lên Ý Tưởng (Tư Duy)</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li><span class="font-bold">Nội dung:</span> Khởi động – Nhận diện thiết bị AI & Lên ý tưởng “Người bạn mới sáng tạo”.</li>
+                        <li><span class="font-bold">Mục tiêu chính:</span> HS nhận diện đồ vật có AI và nghĩ ra ý tưởng.</li>
+                        <li><span class="font-bold">Sản phẩm đầu ra:</span> Phiếu Nhận Diện (Minh chứng B1) + Phiếu Ý Tưởng (Minh chứng B2).</li>
+                    </ul>
+                </div>
+
+                <!-- Tiết 2 -->
+                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                    <h3 class="text-2xl font-semibold text-purple-700 mb-2">Tiết 2: Viết Lệnh, Tạo Hình & Tự Đánh Giá (Thực Hành)</h3>
+                    <ul class="list-disc list-inside ml-4 space-y-1 text-gray-700">
+                        <li><span class="font-bold">Nội dung:</span> Viết prompt – Tạo hình – Tự đánh giá – Tải ảnh & nộp bài.</li>
+                        <li><span class="font-bold">Mục tiêu chính:</span> HS viết câu lệnh, tạo hình bằng AI, và nêu được vai trò của mình & AI.</li>
+                        <li><span class="font-bold">Sản phẩm đầu ra:</span> Hình ảnh AI tạo (Minh chứng B4), Phiếu Viết Câu Lệnh (Minh chứng B3), Phiếu Tự Đánh Giá (Minh chứng B5).</li>
+                    </ul>
+                </div>
+
+                <div class="p-4 bg-yellow-100 rounded-lg border-l-4 border-yellow-500">
+                    <h3 class="text-2xl font-semibold text-yellow-700 mb-2">6 Bước Quy Trình Thực Hiện</h3>
+                    <ol class="list-decimal list-inside ml-4 space-y-2 text-gray-800 font-medium">
+                        <li><span class="font-bold">Khởi động:</span> Nhận diện thiết bị AI (Phiếu nhận diện).</li>
+                        <li><span class="font-bold">Lên ý tưởng:</span> Nghĩ và mô tả về "Người bạn mới sáng tạo" (Phiếu ý tưởng).</li>
+                        <li><span class="font-bold">Viết câu lệnh:</span> Viết prompt mô tả màu sắc, hình dạng, tác dụng (Phiếu viết câu lệnh).</li>
+                        <li><span class="font-bold">Tạo hình ảnh:</span> Dùng AI tạo sinh để tạo hình và chọn hình ưng ý (Sản phẩm hình ảnh).</li>
+                        <li><span class="font-bold">Tự đánh giá:</span> Phân biệt rõ vai trò "Con làm gì?" và "AI làm gì?" (Phiếu tự đánh giá).</li>
+                        <li><span class="font-bold">Nộp bài:</span> Lưu ảnh và nộp vào hệ thống Padlet/Lớp học số.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evaluation Criteria Section (Rubrics) -->
+        <section class="mb-12 bg-white p-6 rounded-xl card-shadow">
+            <h2 class="text-3xl font-bold mb-4 section-header text-red-600">
+                5. Tiêu Chí Đánh Giá (Rubrics)
+            </h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-red-500 text-white">
+                        <tr>
+                            <th scope="col" class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Tiêu Chí (Năng lực)</th>
+                            <th scope="col" class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Mức 1 (Chưa Đạt)</th>
+                            <th scope="col" class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Mức 2 (Đang Hình Thành)</th>
+                            <th scope="col" class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Mức 3 (Đạt)</th>
+                            <th scope="col" class="px-3 py-3 text-left text-xs font-medium uppercase tracking-wider">Mức 4 (Vượt)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200 text-sm">
+                        <tr class="hover:bg-red-50">
+                            <td class="px-3 py-3 whitespace-nowrap font-semibold">1. Nhận diện thiết bị AI</td>
+                            <td class="px-3 py-3">Không nhận ra hoặc nhầm lẫn.</td>
+                            <td class="px-3 py-3">Nhận ra 1-2 thiết bị khi được gợi ý.</td>
+                            <td class="px-3 py-3 bg-green-50">Nhận ra nhiều thiết bị AI, ví dụ đúng.</td>
+                            <td class="px-3 py-3 bg-yellow-50 font-medium">Giải thích được vì sao thiết bị đó có AI.</td>
+                        </tr>
+                        <tr class="hover:bg-red-50">
+                            <td class="px-3 py-3 whitespace-nowrap font-semibold">2. Viết câu lệnh (Prompt)</td>
+                            <td class="px-3 py-3">Không viết được.</td>
+                            <td class="px-3 py-3">Viết được nhưng thiếu chi tiết.</td>
+                            <td class="px-3 py-3 bg-green-50">Viết rõ ràng, đủ ý (màu sắc, hình dạng, tác dụng).</td>
+                            <td class="px-3 py-3 bg-yellow-50 font-medium">Viết đầy đủ, cải tiến câu lệnh 1-2 lần.</td>
+                        </tr>
+                        <tr class="hover:bg-red-50">
+                            <td class="px-3 py-3 whitespace-nowrap font-semibold">3. Sản phẩm hình ảnh (AI tạo)</td>
+                            <td class="px-3 py-3">Sai nhiều chi tiết so với ý tưởng.</td>
+                            <td class="px-3 py-3">Đúng đối tượng nhưng thiếu vài chi tiết.</td>
+                            <td class="px-3 py-3 bg-green-50">Giống ý tưởng, màu sắc rõ ràng.</td>
+                            <td class="px-3 py-3 bg-yellow-50 font-medium">Hình nổi bật, so sánh &ge; 2 bản để chọn ra hình tốt nhất.</td>
+                        </tr>
+                        <tr class="hover:bg-red-50">
+                            <td class="px-3 py-3 whitespace-nowrap font-semibold">4. Phân biệt vai trò Người – AI</td>
+                            <td class="px-3 py-3">Không biết phần nào do mình/AI.</td>
+                            <td class="px-3 py-3">Nói chung chung: "AI giúp con", chưa rõ ràng.</td>
+                            <td class="px-3 py-3 bg-green-50">Nêu đúng: Con nghĩ/viết - AI tạo hình.</td>
+                            <td class="px-3 py-3 bg-yellow-50 font-medium">Nêu rõ, biết kiểm tra & yêu cầu AI chỉnh sửa nếu cần.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white p-4 mt-8">
+        <div class="container mx-auto text-center text-sm">
+            &copy; 2025 AI Mini Project. Tài liệu tham khảo: Vinschool.
+        </div>
+    </footer>
+
+</body>
+</html>
